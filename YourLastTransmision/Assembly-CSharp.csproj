@@ -48,6 +48,7 @@
     <Analyzer Include="/Applications/Unity/Hub/Editor/6000.3.29f1/Unity.app/Contents/Resources/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets/Scripts/TriggerMostrar.cs" />
     <Compile Include="Assets/VRTemplateAssets/Scripts/VideoPlayerRenderTexture.cs" />
     <Compile Include="Assets/Scripts/MostrarBotoObjecte.cs" />
     <Compile Include="Assets/VRTemplateAssets/Scripts/Rotator.cs" />
